@@ -1,0 +1,4 @@
+{$FINANCE_HOST} {
+  encode zstd gzip
+  reverse_proxy ui:3000
+}
